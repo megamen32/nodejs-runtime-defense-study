@@ -1,0 +1,16 @@
+run_id,engine,configuration,case,files_scanned,matches,exit_code,scan_status
+R08,Linux Malware Detect,auto,positive-control,1,1,2,completed
+R08,Linux Malware Detect,auto,A+B+2 controls,4,0,0,completed
+R08,Linux Malware Detect,native,A+B+2 controls,4,0,0,completed
+R09,ClamAV,official,A,1,0,0,completed
+R09,ClamAV,official,B,1,0,0,completed
+R09,ClamAV,official,clean-server,1,0,0,completed
+R09,ClamAV,official,clean-module,1,0,0,completed
+R09,YARA-X,core,A,1,0,0,completed
+R09,YARA-X,core,B,1,0,0,completed
+R09,YARA-X,core,clean-server,1,0,0,completed
+R09,YARA-X,core,clean-module,1,0,0,completed
+R09,YARA-X,full,A,1,0,0,completed
+R09,YARA-X,full,B,1,0,0,completed
+R09,YARA-X,full,clean-server,1,0,0,completed
+R09,YARA-X,full,clean-module,1,0,0,completed

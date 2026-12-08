@@ -27,7 +27,11 @@ The public lab executes fixed harmless text-fixture operations. It contains no r
 
 ## Public release validation
 
-[Machine-readable validation results](data/public-release-validation.json): 12 tests passed, four real benign scenarios, Falco lab rule and all 95 pinned upstream rules passed syntax validation. Wazuh XML fragments parsed successfully. Live sensor tests, Docker build and Vagrant boot were not rerun for this release. Historical counts below derive from the earlier isolated lab, not the public self-test.
+[Machine-readable validation results](data/public-release-validation.json): 16 tests passed, four real benign scenarios, Falco lab rule and all 95 pinned upstream rules passed syntax validation. Wazuh XML fragments parsed successfully. Live sensor tests, Docker build and Vagrant boot were not rerun for this release. Historical counts below derive from the earlier isolated lab, not the public self-test.
+
+## Primary historical observations
+
+[Evidence provenance and redaction](docs/evidence.md) · [Per-run data](data/historical-runs.csv) · [24 observed alert records](data/observed-alerts.csv) · [Static scan records](data/static-checks.csv). These are derived from the verified original archive, not synthetic logs.
 
 ## Historical study
 

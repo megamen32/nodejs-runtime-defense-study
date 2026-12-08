@@ -1,0 +1,24 @@
+run_id,detector,profile,case,run_status,execution_confirmed,changed_existing_files,relevant_rule_counts,positive_control_passed,sensor_healthy,reported_loss_or_errors,target_pid_alerts,source_host_record_sha256,source_result_sha256
+R01,falco,broad,benign-preserve,passed,,2,{},true,true,0,,06cbd023739bc48c9a6b1e502c8b975ecc33e3ac005d2dd271c1a4ddfa8f6d42,7a8c8ec27818c517b3fe473849579cb1d2ee7a7b55cb50df9c531bd6f8d68065
+R02,falco,broad,control,passed,,0,{},true,true,0,,de0d6f07a095d762dc2082d67d09eb4b77d48ca6700f93f7992e6b67ccaa0b90,40934de5823b7b42780613064688f813ef9ff46816417bfa9b3216e3ab30183a
+R03,falco,broad,B,passed,true,0,{},true,true,0,,d33cfdbdc3a1bb54f2f7429eb80ea96685f6b030f34ea83e4f425f400a84eefd,dbf07cee437915349cf537ec469a5b6783f09f56a4322cd8ab60e2e55bc451f1
+R04,falco,broad,A,passed,true,12,"{""Create Hidden Files or Directories"":9,""Interpreted procs outbound network activity"":2}",true,true,0,,71f3d1119bc3b574cb60a327e4cc2271ba3ec4546bcc2f3032d627278c1f3248,383db18ec5ed54232098d58d0a8ab1d2a4a603ffb5a02ed5617845c461ab4dfc
+R05,falco,stable,control,passed,,0,{},true,true,0,,fc61d06dbcd31fe6d599c8c7ba0d94d4fced626582e835138f41661ebbd17ef1,90063a2398a0338945f7e2da4158cd0e651c297d9535ad2b68b3156c0949f798
+R06,falco,stable,B,passed,true,0,{},true,true,0,,f9b662df27891c6a087310948678c86bbb576b9c549bf01780d9bfee18a7ba85,911f2cd61fec1865dd3c4a23b820f5208099ff8f349bbb6c7d773ef34caa1148
+R07,falco,stable,A,passed,true,12,{},true,true,0,,119aefa1bc86117c6a01911b0ec5bff20bea5823a36f3c5c95de65fef10d217e,7519bf2698046eeaddd10cb0ad65da17a9ea64753455503bc5d2894c7f22f9b3
+R08,maldet,stock,static,passed,,0,{},,,,,088e107554a0082044fdadc009b4da92b141daa6c97317aefc9a8b67d917adbb,6b2547375a17f9bf4d23f22e2e9081d0a15057775b14fc758e58baa569b62625
+R09,static,stock,static,passed,,0,{},,,,,817c59a7b09f2f34732a623491f8270eb8da4f30975007059cb3a0bba6272b30,1a0629b5ec8fe1bc3720d0cc2b149e0738874d3251a3d825a381e838014bca7d
+R10,tracee,default,benign-preserve,passed,,2,{},true,true,0,,781499c3a9356e8f3f2c3ef0fdafc3565d1e704ad2cb83db327006720300e287,52dcdde78f5846c2d6661715eee1e9c585fc0fcb6436e26504313fbc19ad7de8
+R11,tracee,default,control,passed,,0,{},true,true,0,,b1acfbe4f535bc11133ffb569b569460efcfa98ff76f0bb5d5366b5e57656c7d,97915cced86bf96e3e0687643dda6fd79003fae27b1b45cfaf2a14699351eec5
+R12,tracee,default,B,passed,true,0,{},true,true,0,,2465c56f7209ad8c3d07df83aa9891e3ac0bb73a1bdf71130ce70451c83a534f,a52445239773ee0069add4cfe35df3496f90656c7fe0786d5c5f6348e047068b
+R13,tracee,default,A,passed,true,12,{},true,true,0,,a76bd892433e429049da721a07d64c8fee858707ea9b2f0a2b30cda9c803da26,4d3e5e55c039dff9ff8d0e1b99230517e8fb127b124fcc2035c6cd0203ccdcf0
+R14,wazuh,generic-fim,benign-preserve,passed,,2,"{""550"":2,""554"":1}",true,true,0,,c3ac3d6a1bc4c234ccab39d4ab6ee603d820aabeebe926ab8839cca228230b6c,68f5e008a7c862c24bd2392e724b6f2deb1aab70cc5cee454d5863ee5950317a
+R15,wazuh,generic-fim,control,passed,,0,{},true,true,,,2aad4b83d284943886bdfd77d82f35193865fc98e06cee0df697f58d822ee444,bc02bec0027f75e1f7f4f7324a2ba8ab1fd6166a1e5618f1fda07e438b540ca1
+R16,wazuh,generic-fim,B,passed,true,0,{},true,true,0,,d9cf82f95b4772f6722eba4fbab39858d612609627b18a02a7dc997e694bd374,7d0e40a0465d0a5125a3647a9ca4e539657cedeccac01b40a6d2aacabac14066
+R17,wazuh,generic-fim,A,passed,true,12,"{""550"":12,""554"":1}",true,true,,,28a54322d5fd448af2e0eb8679bd9328ba107cee2ebdd3d037809f7321adf90b,b99a777785938dca5697c47d39f8b68406f5a1928ac31287af146a1b85e59ca2
+R18,wazuh,stock,control,passed,,0,{},,true,0,,75507098d2c4e9515a8d40fbaa98737a4a3b833aefe71f291c1891445e7dd30e,31737ec32bb5f2ca8aa1fc23b182f423994039069fd96d653342733e76011707
+R19,wazuh,stock,B,passed,true,0,{},,true,0,,6bb6c6cc88414aaec794c56ce5ba8a50a87eaca46bf4b0de7777161fa1513b2f,0de0f8df7b2a87a778a0cf52bf83fd8c55d42c0dc96e3545457d813af20d9975
+R20,wazuh,stock,A,passed,true,12,{},,true,0,,ca51f1a7a66eae9e7f3eac0d74e45243db2589a8baee5a14ffe9306c089067a5,3b7eff3737069bb183682f9b76982470e295f44fa41bae827d1d5e092df3d4eb
+R21,wazuh,whodata,benign-preserve,passed,,2,"{""550"":2,""554"":1}",true,true,0,0,5f7a554f8039aedcdc81699a6531a37bb3f95c37ac1ae863b3b7136880d79b5d,cb96f64081e470307c8e24a716fc009bab513b56e413e063113185e7e4a3cc19
+R22,wazuh,whodata,control,passed,,0,{},true,true,0,0,a880a14677458d8053c3d504df506ee05e495b2bdf08808f74844fdffe88f23e,4101e3610275dd19c2dab3589a478ac51e70748b51f824f72c31b095d0aefe3e
+R23,wazuh,whodata,A,passed,true,12,"{""550"":12,""554"":1}",true,true,0,13,724dfcb8e145538a826447018d152d3a9e014ab415b5a6eab972e23077429e1a,5acf47056e3e3c13f5516c10b8257ba87bef82bd885d6080ac871cd0eed094c7

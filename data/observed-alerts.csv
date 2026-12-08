@@ -1,0 +1,25 @@
+run_id,rule,severity,anonymized_file,attribution_matches_workload,integrity_event
+R04,Create Hidden Files or Directories,Notice,,true,
+R04,Create Hidden Files or Directories,Notice,,true,
+R04,Create Hidden Files or Directories,Notice,,true,
+R04,Create Hidden Files or Directories,Notice,,true,
+R04,Create Hidden Files or Directories,Notice,,true,
+R04,Create Hidden Files or Directories,Notice,,true,
+R04,Create Hidden Files or Directories,Notice,,true,
+R04,Create Hidden Files or Directories,Notice,,true,
+R04,Create Hidden Files or Directories,Notice,,true,
+R04,Interpreted procs outbound network activity,Notice,,true,
+R04,Interpreted procs outbound network activity,Notice,,true,
+R23,550,7,F01,true,changed
+R23,554,5,F02,true,added
+R23,550,7,F03,true,changed
+R23,550,7,F04,true,changed
+R23,550,7,F05,true,changed
+R23,550,7,F06,true,changed
+R23,550,7,F07,true,changed
+R23,550,7,F08,true,changed
+R23,550,7,F09,true,changed
+R23,550,7,F10,true,changed
+R23,550,7,F11,true,changed
+R23,550,7,F12,true,changed
+R23,550,7,F13,true,changed

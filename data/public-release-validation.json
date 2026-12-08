@@ -4,7 +4,7 @@
   "node": "v22.22.2",
   "tests": [
     "----------------------------------------------------------------------",
-    "Ran 12 tests in 1.255s",
+    "Ran 16 tests in 2.067s",
     "",
     "OK"
   ],
@@ -82,5 +82,6 @@
   "vagrant_boot_tested": false,
   "note": "Real benign workloads and synthetic alert-parser tests; Falco syntax validation only; not a new live malware or sensor experiment.",
   "public_fetch_helper_tested": true,
-  "public_fetch_helper_passed": true
+  "public_fetch_helper_passed": true,
+  "historical_evidence_consistency_tests": 4
 }

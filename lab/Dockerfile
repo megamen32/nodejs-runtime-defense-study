@@ -3,6 +3,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends python3 make &&
 WORKDIR /app
 COPY Makefile ./
 COPY lab/ ./lab/
+COPY data/ ./data/
 ENV PYTHONDONTWRITEBYTECODE=1
 USER node
 CMD ["make", "test"]

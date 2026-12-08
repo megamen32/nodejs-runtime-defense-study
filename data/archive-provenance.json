@@ -1,0 +1,10 @@
+{
+  "archive_sha256": "a7311552c4f343076ddf214858d6f0dd2791f2dceb7b944e5f8b0855030aba6b",
+  "source_manifest_entries_verified": 128,
+  "historical_host_records_matched_to_highlights": 23,
+  "dynamic_runs": 21,
+  "static_scan_batches": 2,
+  "static_file_checks_excluding_health_controls": 20,
+  "selected_observed_alert_records": 24,
+  "export": "allowlisted, anonymized and reordered projections; source archive not public"
+}
