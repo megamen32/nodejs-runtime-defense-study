@@ -1,0 +1,7 @@
+# New benign sensor pipeline check; not a historical detector rule.
+- rule: Lab fixture opened for writing
+  desc: Observe write-intent opens of the dedicated benign fixture directory
+  condition: evt.type in (open, openat, openat2) and evt.dir=< and evt.is_open_write=true and fd.name glob "/var/tmp/nodejs-defense-lab/files/*"
+  output: "Benign lab fixture write (file=%fd.name pid=%proc.pid process=%proc.name)"
+  priority: NOTICE
+  tags: [lab, filesystem]

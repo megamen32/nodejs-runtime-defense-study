@@ -1,0 +1,8 @@
+# Optional defensive pilot selection; load upstream rules first.
+rules:
+  - enable:
+      rule: Create Hidden Files or Directories
+  - enable:
+      rule: Interpreted procs outbound network activity
+rule_matching: all
+json_output: true

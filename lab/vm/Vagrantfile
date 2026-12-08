@@ -1,0 +1,13 @@
+# Optional disposable Linux VM for benign live-sensor checks; no shared host folder.
+Vagrant.configure("2") do |config|
+  config.vm.box = "generic/ubuntu2204"
+  config.vm.synced_folder ".", "/vagrant", disabled: true
+  config.vm.provider :libvirt do |v|
+    v.memory = 8192
+    v.cpus = 4
+  end
+  config.vm.provision "shell", inline: <<-SHELL
+    apt-get update
+    apt-get install -y python3 nodejs make git ca-certificates
+  SHELL
+end

@@ -1,0 +1,9 @@
+engine,version,project,version_reference,rules_reference
+Falco,0.45.2,https://github.com/falcosecurity/falco,https://github.com/falcosecurity/falco/releases/tag/0.45.2,https://github.com/falcosecurity/rules/tree/falco-rules-5.2.0
+Wazuh,4.14.11,https://github.com/wazuh/wazuh,https://github.com/wazuh/wazuh/releases/tag/v4.14.11,https://github.com/wazuh/wazuh/blob/v4.14.11/ruleset/rules/0015-ossec_rules.xml
+Tracee,0.24.1,https://github.com/aquasecurity/tracee,https://github.com/aquasecurity/tracee/releases/tag/v0.24.1,https://github.com/aquasecurity/tracee/tree/v0.24.1
+Kunai,0.6.2,https://github.com/kunai-project/kunai,https://github.com/kunai-project/kunai/releases,
+ClamAV,1.5.5,https://github.com/Cisco-Talos/clamav,https://github.com/Cisco-Talos/clamav/releases/tag/clamav-1.5.5,https://docs.clamav.net/manual/Usage/SignatureManagement.html
+YARA-X,1.25.0,https://github.com/VirusTotal/yara-x,https://github.com/VirusTotal/yara-x/releases/tag/v1.25.0,https://github.com/YARAHQ/yara-forge/releases/tag/20261206
+YARA Forge,20261206,https://github.com/YARAHQ/yara-forge,https://github.com/YARAHQ/yara-forge/releases/tag/20261206,https://github.com/YARAHQ/yara-forge
+Linux Malware Detect,2.0.1,https://github.com/rfxn/linux-malware-detect,https://github.com/rfxn/linux-malware-detect/releases/tag/v2.0.1,https://github.com/rfxn/linux-malware-detect

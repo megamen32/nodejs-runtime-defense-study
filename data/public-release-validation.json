@@ -1,0 +1,86 @@
+{
+  "kind": "public-release-validation",
+  "python": "Python 3.10.12",
+  "node": "v22.22.2",
+  "tests": [
+    "----------------------------------------------------------------------",
+    "Ran 12 tests in 1.255s",
+    "",
+    "OK"
+  ],
+  "demo": {
+    "kind": "benign-workload-self-test",
+    "live_sensor_test": false,
+    "results": [
+      {
+        "scenario": "clean",
+        "modified": [],
+        "added": [],
+        "deleted": [],
+        "workload_ok": true
+      },
+      {
+        "scenario": "write",
+        "modified": [
+          "a.txt",
+          "b.txt"
+        ],
+        "added": [
+          "notice.txt"
+        ],
+        "deleted": [],
+        "workload_ok": true
+      },
+      {
+        "scenario": "hidden",
+        "modified": [],
+        "added": [
+          ".healthcheck"
+        ],
+        "deleted": [],
+        "workload_ok": true
+      },
+      {
+        "scenario": "authorized-copy",
+        "modified": [
+          "a.txt"
+        ],
+        "added": [],
+        "deleted": [],
+        "workload_ok": true
+      }
+    ]
+  },
+  "falco_lab_rule_validation": true,
+  "falco_upstream_bundle_validation": true,
+  "upstream_rule_metadata": {
+    "falco_rules.yaml": {
+      "rules": 25,
+      "git_blob": "1e0d427c63d61f13bed136526d84c3fdc706ce65",
+      "sha256": "30a1a60263ab97650c851011468da03b17fc0096a7cfa3b6686eba5de73b865b",
+      "matched_historical_rules": []
+    },
+    "falco-incubating_rules.yaml": {
+      "rules": 31,
+      "git_blob": "4157a782ec4ac7b5cad2050684e673b90ee2dc45",
+      "sha256": "47bf87041e2f39ca336e7acf1ae4e6183771a92e81031f367d01f2b49cabe1ac",
+      "matched_historical_rules": []
+    },
+    "falco-sandbox_rules.yaml": {
+      "rules": 39,
+      "git_blob": "a01cf99eaa8f8ee7a9b79f7341c9446a122416d7",
+      "sha256": "f05ad34f07c43930932ea6dd84c08a37bc8e5ba9f88901ca091ff1b52b3f33d3",
+      "matched_historical_rules": [
+        "Interpreted procs outbound network activity",
+        "Create Hidden Files or Directories"
+      ]
+    }
+  },
+  "wazuh_xml_parse": true,
+  "live_sensor_test": false,
+  "docker_build_tested": false,
+  "vagrant_boot_tested": false,
+  "note": "Real benign workloads and synthetic alert-parser tests; Falco syntax validation only; not a new live malware or sensor experiment.",
+  "public_fetch_helper_tested": true,
+  "public_fetch_helper_passed": true
+}

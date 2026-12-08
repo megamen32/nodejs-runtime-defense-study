@@ -13,3 +13,9 @@
 *.cjs
 *.mjs
 .env*
+
+# Reviewed benign fixture only
+!lab/workload.cjs
+lab/upstream/
+__pycache__/
+*.pyc

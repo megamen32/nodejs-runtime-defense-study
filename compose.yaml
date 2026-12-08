@@ -1,0 +1,12 @@
+# Offline-at-runtime, unprivileged benign workload and verifier self-test.
+services:
+  selftest:
+    build:
+      context: .
+      dockerfile: lab/Dockerfile
+    network_mode: none
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=32m
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]

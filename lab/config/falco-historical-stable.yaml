@@ -1,0 +1,5 @@
+# Reconstructed historical profile, not a byte-for-byte export.
+rules_files:
+  - lab/upstream/falco_rules.yaml
+rule_matching: all
+json_output: true

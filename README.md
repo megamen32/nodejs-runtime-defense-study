@@ -1,4 +1,36 @@
-# Node.js runtime defense: a small comparative study
+# Node.js runtime defense — comparative study and reproducible lab
+
+**Historical experiment:** 2026-12-08. Two quarantined JavaScript samples and benign controls. This repository includes a runnable safe workload, independent ground truth, a detector-output verifier and versioned configuration examples.
+
+## Start here
+
+    git clone https://github.com/megamen32/nodejs-runtime-defense-study.git
+    cd nodejs-runtime-defense-study
+    make test
+    make demo
+
+[Lab runbook](lab/README.md) · [Behavior models](docs/behavior.md) · [Lab architecture](docs/architecture.md) · [Rules and acceptance criteria](docs/rules-and-validation.md) · [Historical evidence](data/historical-observations.json) · [All engine repositories and versions](data/tools.csv) · [Русский отчёт](docs/report.ru.md)
+
+The public lab executes fixed harmless text-fixture operations. It contains no runnable malware. The historical observations below are **not** results of the public self-test. A fresh live sensor test requires a disposable Linux VM and separately verified health.
+
+## Tested open-source engines
+
+| Engine | Source repository | Version tested |
+| --- | --- | --- |
+| [Falco](https://github.com/falcosecurity/falco) | [Pinned official rules](https://github.com/falcosecurity/rules/tree/falco-rules-5.2.0) | 0.45.2 |
+| [Wazuh](https://github.com/wazuh/wazuh) | [FIM rules](https://github.com/wazuh/wazuh/blob/v4.14.11/ruleset/rules/0015-ossec_rules.xml) | 4.14.11 |
+| [Tracee](https://github.com/aquasecurity/tracee) | [Release](https://github.com/aquasecurity/tracee/releases/tag/v0.24.1) | 0.24.1 |
+| [Kunai](https://github.com/kunai-project/kunai) | [Releases](https://github.com/kunai-project/kunai/releases) | 0.6.2 |
+| [ClamAV](https://github.com/Cisco-Talos/clamav) | [Release](https://github.com/Cisco-Talos/clamav/releases/tag/clamav-1.5.5) | 1.5.5 |
+| [YARA-X](https://github.com/VirusTotal/yara-x) | [YARA Forge rules](https://github.com/YARAHQ/yara-forge) | 1.25.0 |
+| [Linux Malware Detect](https://github.com/rfxn/linux-malware-detect) | [Release](https://github.com/rfxn/linux-malware-detect/releases/tag/v2.0.1) | 2.0.1 |
+
+## Public release validation
+
+[Machine-readable validation results](data/public-release-validation.json): 12 tests passed, four real benign scenarios, Falco lab rule and all 95 pinned upstream rules passed syntax validation. Wazuh XML fragments parsed successfully. Live sensor tests, Docker build and Vagrant boot were not rerun for this release. Historical counts below derive from the earlier isolated lab, not the public self-test.
+
+## Historical study
+
 
 **Experiment date:** 2026-12-08. **Scope:** two quarantined JavaScript samples, identified by SHA-256, plus benign controls. This is a defensive, observational study, not a general antivirus ranking.
 

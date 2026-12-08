@@ -1,0 +1,15 @@
+# Dedicated VM only. Do not overwrite an existing production Falco config.
+engine:
+  kind: modern_ebpf
+rules_files:
+  - lab/config/falco-lab.rules.yaml
+rule_matching: all
+json_output: true
+stdout_output:
+  enabled: true
+syslog_output:
+  enabled: false
+file_output:
+  enabled: false
+webserver:
+  enabled: false

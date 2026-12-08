@@ -14,3 +14,5 @@ These sources document the tools and configurations; the observed experimental r
 - [YARA Forge](https://github.com/YARAHQ/yara-forge)
 - [Linux Malware Detect](https://github.com/rfxn/linux-malware-detect)
 - [GitHub policy on malware research](https://docs.github.com/en/site-policy/acceptable-use-policies/github-active-malware-or-exploits)
+
+See also the [complete machine-readable source index](../data/tools.csv), [rules and validation](rules-and-validation.md), and [safe lab](../lab/README.md).

@@ -1,0 +1,10 @@
+# Reconstructed historical comparison, not production guidance.
+rules_files:
+  - lab/upstream/falco_rules.yaml
+  - lab/upstream/falco-incubating_rules.yaml
+  - lab/upstream/falco-sandbox_rules.yaml
+rules:
+  - enable:
+      rule: "*"
+rule_matching: all
+json_output: true

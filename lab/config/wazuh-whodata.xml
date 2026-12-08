@@ -1,0 +1,7 @@
+<!-- Use instead of realtime.xml; check the actual provider at runtime. -->
+<syscheck>
+  <directories check_all="yes" whodata="yes" report_changes="no">/var/tmp/nodejs-defense-lab/files</directories>
+  <whodata>
+    <provider>ebpf</provider>
+  </whodata>
+</syscheck>

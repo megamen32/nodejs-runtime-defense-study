@@ -1,0 +1,4 @@
+<!-- Merge into the existing ossec_config/syscheck on a disposable VM. -->
+<syscheck>
+  <directories check_all="yes" realtime="yes" report_changes="no">/var/tmp/nodejs-defense-lab/files</directories>
+</syscheck>
