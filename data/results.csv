@@ -1,0 +1,13 @@
+detector,version,configuration,metric,sample_a,sample_b,clean_control,notes
+Kunai,0.6.2,community rules,relevant distinguishing alert,0,0,0,Earlier phase; generic heuristic also seen in control
+Falco,0.45.2,stable,relevant alerts,0,0,0,Official rules
+Falco,0.45.2,extended official,relevant alerts,11,0,0,Notice severity
+Wazuh,4.14.11,default FIM,project alerts,0,0,0,Default monitored scope
+Wazuh,4.14.11,project realtime FIM,project alerts,13,0,0,12 changes and 1 addition
+Wazuh,4.14.11,project eBPF who-data,attributed project alerts,13,NA,0,All 13 attributed to actual Node process; B not rerun
+Tracee,0.24.1,30 stock signatures,relevant alerts,0,0,0,Useful telemetry not counted as alert
+ClamAV,1.5.5,standard databases,static matches,0,0,0,Separate positive control succeeded
+YARA-X + YARA Forge,1.25.0,core 5074 rules,static matches,0,0,0,2026-12-06
+YARA-X + YARA Forge,1.25.0,full 11855 rules,static matches,0,0,0,2026-12-06
+Linux Malware Detect,2.0.1,automatic,static matches,0,0,0,Separate positive control succeeded
+Linux Malware Detect,2.0.1,native,static matches,0,0,0,Separate positive control succeeded

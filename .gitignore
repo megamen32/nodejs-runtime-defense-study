@@ -1,0 +1,15 @@
+# This project is deliberately documentation and aggregate data only.
+/samples/
+/private/
+/raw/
+/evidence/
+*.zip
+*.tgz
+*.tar
+*.gz
+*.qcow2
+*.pcap
+*.js
+*.cjs
+*.mjs
+.env*

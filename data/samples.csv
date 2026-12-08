@@ -1,0 +1,3 @@
+sample_id,report_label,size_bytes,sha256,provenance_note
+A,Lilith,10750,e8ec5c0737f2b7cc471b4cd5bd30ab3e62b0b961267d9e3ecab743c69d74ee41,Quarantined sample
+B,Ghost,2187,5c234f7f06b2d45980fa073c8e0f6dfc018a231a4f206c378b331aab9615f503,Original attacker provenance not independently verified
