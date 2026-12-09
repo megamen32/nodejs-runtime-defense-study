@@ -78,10 +78,38 @@
   },
   "wazuh_xml_parse": true,
   "live_sensor_test": false,
-  "docker_build_tested": false,
+  "docker_build_tested": true,
   "vagrant_boot_tested": false,
-  "note": "Real benign workloads and synthetic alert-parser tests; Falco syntax validation only; not a new live malware or sensor experiment.",
+  "note": "Public benign workloads and synthetic alert-parser tests passed on GitHub Actions, natively and in Docker. Falco syntax validation and QEMU guest boot are confirmed. Live sensor alerts and Vagrant boot were not rerun to completion.",
   "public_fetch_helper_tested": true,
   "public_fetch_helper_passed": true,
-  "historical_evidence_consistency_tests": 4
+  "historical_evidence_consistency_tests": 4,
+  "docker_build_passed": true,
+  "docker_selftest_passed": true,
+  "vagrant_syntax_passed": true,
+  "ci": {
+    "commit": "317b2924b927f7771180b3024739bf2871f50ab0",
+    "run_url": "https://github.com/megamen32/nodejs-runtime-defense-study/actions/runs/48192743621",
+    "conclusion": "success",
+    "jobs": {
+      "selftest": "success",
+      "docker": "success"
+    },
+    "tests_each": 16
+  },
+  "qemu_boot_smoke": {
+    "date_utc": "2026-12-09",
+    "environment": "QEMU/KVM, fresh disposable overlays from previously prepared clean images",
+    "kernel": "5.15.0-203-generic",
+    "node": "22.23.5",
+    "python": "3.10.12",
+    "falco_version": "0.45.2",
+    "wazuh_version": "4.14.11",
+    "verified_clean_image_sha256_matches": 3,
+    "guests_booted": 2,
+    "guest_agent_responded": 2,
+    "network": "loopback only",
+    "live_alert_capture_completed": false,
+    "cleanup": "both guests stopped and temporary overlays deleted"
+  }
 }

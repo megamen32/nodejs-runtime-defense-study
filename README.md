@@ -27,7 +27,7 @@ The public lab executes fixed harmless text-fixture operations. It contains no r
 
 ## Public release validation
 
-[Machine-readable validation results](data/public-release-validation.json): 16 tests passed, four real benign scenarios, Falco lab rule and all 95 pinned upstream rules passed syntax validation. Wazuh XML fragments parsed successfully. Live sensor tests, Docker build and Vagrant boot were not rerun for this release. Historical counts below derive from the earlier isolated lab, not the public self-test.
+[Machine-readable validation results](data/public-release-validation.json): 16 tests passed, four real benign scenarios, Falco lab rule and all 95 pinned upstream rules passed syntax validation. Wazuh XML fragments parsed successfully. [GitHub Actions](https://github.com/megamen32/nodejs-runtime-defense-study/actions/runs/48192743621) confirmed all 16 tests both natively and inside Docker Compose, including image build and cleanup. Two fresh QEMU/KVM guests with Falco 0.45.2 and Wazuh 4.14.11 booted and responded through the guest agent; the new live sensor alert test was not completed. Vagrantfile syntax passed, but Vagrant boot remains unverified. Historical counts below derive from the earlier isolated lab, not the public self-test.
 
 ## Primary historical observations
 

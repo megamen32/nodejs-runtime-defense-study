@@ -73,3 +73,7 @@ Remove --require-who-data for the realtime-only comparison. Run clean, hidden an
     falco -V lab/upstream/falco_rules.yaml -V lab/upstream/falco-incubating_rules.yaml -V lab/upstream/falco-sandbox_rules.yaml
 
 The three defensive files come from the historical upstream tag and are checked against pinned Git blob hashes. See [rule sources and acceptance criteria](../docs/rules-and-validation.md), [architecture](../docs/architecture.md) and [historical methodology](../docs/methodology.md). Historical profiles are reconstructed, not exact private exports. The public live-sensor procedure is documented but not yet independently rerun. Actual malware and its execution harness are not distributed.
+
+## Verification update — 2026-12-09
+
+[GitHub Actions run 48192743621](https://github.com/megamen32/nodejs-runtime-defense-study/actions/runs/48192743621) passed both the native and Docker Compose self-tests (16 tests each). A fresh QEMU/KVM boot smoke test succeeded for two previously prepared clean guests with Falco and Wazuh: their versions and loopback-only network were verified, then both guests were stopped and temporary overlays deleted. Sensor alert capture in these new guests was not completed; Vagrantfile syntax is valid but a Vagrant/libvirt boot is not verified. See the [validation record](../data/public-release-validation.json).
